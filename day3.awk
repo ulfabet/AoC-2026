@@ -16,7 +16,6 @@ func part(n) {
                     if (map[row+y+x, col+x-y] != "#") continue
                     if (map[row+x, col-y] != "#") continue
                     result += 1
-                    # print "here", row, col
                 }
             }
         }
