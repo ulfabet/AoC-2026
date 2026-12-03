@@ -8,6 +8,7 @@ function analfabetically(ka, va, kb, vb) {
 }
 
 function run(program) {
+    result = 0
     current = "r"
     for (pc in program) {
         diff = index(waypoints, program[pc]) - index(waypoints, current)
